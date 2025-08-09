@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - Student Placement Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">[Logo]</div>
+      <div class="site-title">Student Placement Portal</div>
+      <button id="mobileMenuBtn" class="mobile-menu">☰</button>
+    </div>
+  </header>
+
+  <div class="container app-layout">
+    <aside id="sidebar" class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="dashboard.html" class="active">Home</a></li>
+          <li><a href="#">Applications</a></li>
+          <li><a href="#">Placement Results</a></li>
+          <li><a href="programs.html">Program List</a></li>
+          <li><a href="#">Cluster Points</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="logout-wrap">
+        <button id="logoutBtn" class="btn-ghost">Logout</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="welcome">
+        <h1>Welcome, <span id="userIndex">Student</span></h1>
+        <p class="muted">This dashboard demonstrates a KUCCPS-style layout — sample data below.</p>
+      </section>
+
+      <section class="cards">
+        <div class="card">
+          <h3>Recent Updates</h3>
+          <ul id="updatesList">
+            <!-- JS populates -->
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="programs.html">Browse Programs</a></li>
+            <li><a href="#">View Cluster Points</a></li>
+            <li><a href="#">Check Placement</a></li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">&copy; <span id="year2"></span> Student Placement Portal - Demo</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

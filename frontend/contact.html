@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact - Student Placement Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">[Logo]</div>
+      <div class="site-title">Student Placement Portal</div>
+      <button id="mobileMenuBtn3" class="mobile-menu">☰</button>
+    </div>
+  </header>
+
+  <div class="container app-layout">
+    <aside id="sidebar3" class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="dashboard.html">Home</a></li>
+          <li><a href="#">Applications</a></li>
+          <li><a href="#">Placement Results</a></li>
+          <li><a href="programs.html">Program List</a></li>
+          <li><a href="#">Cluster Points</a></li>
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="logout-wrap">
+        <button id="logoutBtn3" class="btn-ghost">Logout</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section>
+        <h1>Contact Us</h1>
+        <p class="muted">Send us a message and we'll get back to you (demo only).</p>
+
+        <form id="contactForm" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">&copy; <span id="year4"></span> Student Placement Portal - Demo</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

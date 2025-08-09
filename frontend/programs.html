@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programs - Student Placement Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">[Logo]</div>
+      <div class="site-title">Student Placement Portal</div>
+      <button id="mobileMenuBtn2" class="mobile-menu">☰</button>
+    </div>
+  </header>
+
+  <div class="container app-layout">
+    <aside id="sidebar2" class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="dashboard.html">Home</a></li>
+          <li><a href="#">Applications</a></li>
+          <li><a href="#">Placement Results</a></li>
+          <li><a href="programs.html" class="active">Program List</a></li>
+          <li><a href="#">Cluster Points</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="logout-wrap">
+        <button id="logoutBtn2" class="btn-ghost">Logout</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section>
+        <h1>Program List</h1>
+        <p class="muted">Sample programs and minimum requirements below.</p>
+
+        <div class="table-wrap">
+          <table id="programsTable">
+            <thead>
+              <tr>
+                <th>Program Name</th>
+                <th>Code</th>
+                <th>Minimum Requirements</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- JS populates -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">&copy; <span id="year3"></span> Student Placement Portal - Demo</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
